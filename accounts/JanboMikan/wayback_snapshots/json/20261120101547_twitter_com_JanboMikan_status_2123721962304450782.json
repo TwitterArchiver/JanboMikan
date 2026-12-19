@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2123370701516107800",
+    "created_at": "2026-11-20T10:15:47.000Z",
+    "display_text_range": [
+      16,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T11:15:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123721962304450782"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1713204285687898112",
+          "start": 0,
+          "username": "Mercuriusdream"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123721962304450782",
+    "in_reply_to_user_id": "1713204285687898112",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123563430930153916",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mercuriusdream girl inside"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2123370701516107800",
+        "created_at": "2026-11-20T10:15:47.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T11:15:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123721962304450782"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1713204285687898112",
+              "start": 0,
+              "username": "Mercuriusdream"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123721962304450782",
+        "in_reply_to_user_id": "1713204285687898112",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123563430930153916",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mercuriusdream girl inside"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1713204285687898112",
+        "conversation_id": "2123370701516107800",
+        "created_at": "2026-11-19T23:45:50.000Z",
+        "display_text_range": [
+          12,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T00:45:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123563430930153916"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123563430930153916",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123370701516107800",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan &gt; 白色雌粉\n\ngirl is so based"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2123721962304450782",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25125,
+          "following_count": 711,
+          "like_count": 25611,
+          "listed_count": 66,
+          "media_count": 506,
+          "tweet_count": 13952
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-14T14:45:11.000Z",
+        "description": "chromium and mlx-lm contributor ie 말아로코",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mercuriusdream.com",
+                "end": 23,
+                "expanded_url": "https://mercuriusdream.com",
+                "start": 0,
+                "url": "https://t.co/LjXCRB4u5N"
+              }
+            ]
+          }
+        },
+        "id": "1713204285687898112",
+        "is_identity_verified": false,
+        "location": "CVE-2026-106340",
+        "most_recent_tweet_id": "2123619043743822000",
+        "name": "안개구름",
+        "pinned_tweet_id": "2123606173681406195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1713204285687898112/1794499946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123607136110518272/ispDPtRO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 697,
+          "like_count": 79055,
+          "listed_count": 1,
+          "media_count": 602,
+          "tweet_count": 6513
+        },
+        "url": "https://t.co/LjXCRB4u5N",
+        "username": "Mercuriusdream",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

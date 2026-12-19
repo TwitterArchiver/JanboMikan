@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2127356992544977026",
+    "created_at": "2026-12-01T02:34:06.000Z",
+    "display_text_range": [
+      9,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T03:34:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127592041735704992"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2086258214631591936",
+          "start": 0,
+          "username": "netxfer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127592041735704992",
+    "in_reply_to_user_id": "2086258214631591936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127387246856978721",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@netxfer 路径依赖导致的x"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2127356992544977026",
+        "created_at": "2026-12-01T02:34:06.000Z",
+        "display_text_range": [
+          9,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T03:34:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127592041735704992"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2086258214631591936",
+              "start": 0,
+              "username": "netxfer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127592041735704992",
+        "in_reply_to_user_id": "2086258214631591936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127387246856978721",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@netxfer 路径依赖导致的x"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086258214631591936",
+        "conversation_id": "2127356992544977026",
+        "created_at": "2026-11-30T13:00:19.000Z",
+        "display_text_range": [
+          12,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:00:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127387246856978721"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127387246856978721",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 70,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127356992544977026",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan 没有蜜柑的爸妈我有点不习惯"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2127592041735704992",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25687,
+          "following_count": 724,
+          "like_count": 26014,
+          "listed_count": 69,
+          "media_count": 519,
+          "tweet_count": 14209
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T01:09:40.000Z",
+        "description": "过气C++程序员/1986.11生于西安鄠邑/2013.10起常驻上海张江/172cm/70kg/性别认同女/无性恋/2026.8.26起含糖/精神状态正常/MtF也可能是MtX/心理年龄可能定格在2009年大学毕业的22岁",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/netxfer",
+                "end": 23,
+                "expanded_url": "https://github.com/netxfer",
+                "start": 0,
+                "url": "https://t.co/IoGIfLvTeM"
+              }
+            ]
+          }
+        },
+        "id": "2086258214631591936",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2127586642521202851",
+        "name": "天涯過客",
+        "pinned_tweet_id": "2109306918888173798",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127454041215303680/NdEdt1f-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 431,
+          "following_count": 359,
+          "like_count": 14211,
+          "listed_count": 1,
+          "media_count": 111,
+          "tweet_count": 1877
+        },
+        "url": "https://t.co/IoGIfLvTeM",
+        "username": "netxfer",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

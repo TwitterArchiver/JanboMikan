@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2129168921693405386",
+    "created_at": "2026-12-06T08:37:32.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T09:37:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129495443583467956"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1454436768330174470",
+          "start": 0,
+          "username": "wan258147"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129495443583467956",
+    "in_reply_to_user_id": "1454436768330174470",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129470093709217922",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wan258147 那很抽了x"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2129168921693405386",
+        "created_at": "2026-12-06T08:37:32.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:37:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129495443583467956"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1454436768330174470",
+              "start": 0,
+              "username": "wan258147"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129495443583467956",
+        "in_reply_to_user_id": "1454436768330174470",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129470093709217922",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wan258147 那很抽了x"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1454436768330174470",
+        "conversation_id": "2129168921693405386",
+        "created_at": "2026-12-06T06:56:48.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:56:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129470093709217922"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129470093709217922",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129168921693405386",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan 比我还抽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2129495443583467956",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2129493900440346671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26102,
+          "following_count": 740,
+          "like_count": 26272,
+          "listed_count": 72,
+          "media_count": 524,
+          "tweet_count": 14317
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-30T13:15:34.000Z",
+        "description": "175/80kg无聊肥仔一个，是个摄影和COSER，喜欢喝酒，想扩列，不常上推，关注喵私信20🚪加扣扣。开放空间，很有活人感，很好说话，可以来找我倾诉哦！欢迎礼貌的人来聊天QQ3345724410\n（os：什么时候能到一千粉）",
+        "id": "1454436768330174470",
+        "is_identity_verified": false,
+        "location": "深圳",
+        "most_recent_tweet_id": "2129470093709217922",
+        "name": "暮暮大胃袋",
+        "pinned_tweet_id": "2125835844640739573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1454436768330174470/1681611493",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1498314489808228354/pM1l-G47_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 647,
+          "following_count": 294,
+          "like_count": 83,
+          "listed_count": 13,
+          "media_count": 28,
+          "tweet_count": 235
+        },
+        "url": "",
+        "username": "wan258147",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

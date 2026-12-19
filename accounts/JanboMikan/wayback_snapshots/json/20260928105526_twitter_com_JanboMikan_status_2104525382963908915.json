@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2104164152822661380",
+    "created_at": "2026-09-28T10:55:26.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T11:55:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104525382963908915"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2064335493576392704",
+          "start": 0,
+          "username": "KuroiHebi_2001"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104525382963908915",
+    "in_reply_to_user_id": "2064335493576392704",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104486216678977753",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KuroiHebi_2001 😋😋"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2104164152822661380",
+        "created_at": "2026-09-28T10:55:26.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T11:55:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104525382963908915"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2064335493576392704",
+              "start": 0,
+              "username": "KuroiHebi_2001"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104525382963908915",
+        "in_reply_to_user_id": "2064335493576392704",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104486216678977753",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KuroiHebi_2001 😋😋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2064335493576392704",
+        "conversation_id": "2104164152822661380",
+        "created_at": "2026-09-28T08:19:48.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T09:19:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104486216678977753"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104486216678977753",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104164152822661380",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan 每天一个雷霆推文（好看爱看多来点）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2104525382963908915",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23129,
+          "following_count": 676,
+          "like_count": 24049,
+          "listed_count": 65,
+          "media_count": 446,
+          "tweet_count": 12943
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-09T13:16:28.000Z",
+        "description": "这里是堕落魅魔小黑蛇，182/70kg，减肥ing，男娘，跨，🍥，孤独，可撩可约，01年，ip北京，英国MA，可撩可约可线下，暂无🚪，欢迎私信加好友骚扰哦～",
+        "id": "2064335493576392704",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2104512332638621886",
+        "name": "堕落魅魔小黑蛇🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064335493576392704/1785666368",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085290205578428416/AX-wd_uv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 12,
+          "like_count": 21,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 50
+        },
+        "url": "",
+        "username": "KuroiHebi_2001",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

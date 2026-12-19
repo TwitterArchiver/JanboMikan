@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2129893696787341474",
+    "created_at": "2026-12-08T12:43:58.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T13:43:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130282237371519104"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1755419992991100928",
+          "start": 0,
+          "username": "li_xiao43252"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130282237371519104",
+    "in_reply_to_user_id": "1755419992991100928",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130168304824402296",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@li_xiao43252 机械人x"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2129893696787341474",
+        "created_at": "2026-12-08T12:43:58.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T13:43:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130282237371519104"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1755419992991100928",
+              "start": 0,
+              "username": "li_xiao43252"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130282237371519104",
+        "in_reply_to_user_id": "1755419992991100928",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130168304824402296",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@li_xiao43252 机械人x"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1755419992991100928",
+        "conversation_id": "2129893696787341474",
+        "created_at": "2026-12-08T05:11:15.000Z",
+        "display_text_range": [
+          12,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T06:11:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130168304824402296"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130168304824402296",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129893696787341474",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan 底下是放了两个电子元件变成变成电磁水枪了吗😰"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "生活号 @TainiiMikan || 是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2130282237371519104",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2129493900440346671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26328,
+          "following_count": 766,
+          "like_count": 26414,
+          "listed_count": 72,
+          "media_count": 527,
+          "tweet_count": 14422
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-08T02:35:32.000Z",
+        "description": "（复仇派倾向加剧）\nA 明日方舟，アークナイツ\n明日方舟：終末地\n少女前線2：追放\nWar Thunder\nBlue Archive\nplayer",
+        "id": "1755419992991100928",
+        "is_identity_verified": false,
+        "location": "Яhode Island",
+        "most_recent_tweet_id": "2130235016227786865",
+        "name": "Dr.unknown",
+        "pinned_tweet_id": "2113731820122759202",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1755419992991100928/1791561621",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113717971646566400/Iq0ieSJd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64,
+          "following_count": 145,
+          "like_count": 4920,
+          "listed_count": 1,
+          "media_count": 559,
+          "tweet_count": 1652
+        },
+        "url": "",
+        "username": "li_xiao43252",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

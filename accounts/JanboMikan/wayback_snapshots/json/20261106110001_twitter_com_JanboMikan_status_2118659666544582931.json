@@ -1,0 +1,171 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117209235587227648"
+      ]
+    },
+    "author_id": "1976995735532138496",
+    "conversation_id": "2118659666544582931",
+    "created_at": "2026-11-06T11:00:01.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T12:00:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118659666544582931"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4r8ZoWCtIZ",
+          "end": 99,
+          "expanded_url": "https://x.com/JanboMikan/status/2118659666544582931/photo/1",
+          "media_key": "3_2117209235587227648",
+          "start": 76,
+          "url": "https://t.co/4r8ZoWCtIZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118659666544582931",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117209235587227648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我爸：你打算什么时候做手术？\n我：等攒够钱。\n我爸：要多少？\n我：十万。\n我爸：这么贵……哎，索性凑二十万把你弟也带上吧，两个闺女收彩礼，回本能快点。 https://t.co/4r8ZoWCtIZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2508,
+        "media_key": "3_2117209235587227648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHWlRJaYAAR5a9.jpg",
+        "width": 2265
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117209235587227648"
+          ]
+        },
+        "author_id": "1976995735532138496",
+        "conversation_id": "2118659666544582931",
+        "created_at": "2026-11-06T11:00:01.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T12:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118659666544582931"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4r8ZoWCtIZ",
+              "end": 99,
+              "expanded_url": "https://x.com/JanboMikan/status/2118659666544582931/photo/1",
+              "media_key": "3_2117209235587227648",
+              "start": 76,
+              "url": "https://t.co/4r8ZoWCtIZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118659666544582931",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117209235587227648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我爸：你打算什么时候做手术？\n我：等攒够钱。\n我爸：要多少？\n我：十万。\n我爸：这么贵……哎，索性凑二十万把你弟也带上吧，两个闺女收彩礼，回本能快点。 https://t.co/4r8ZoWCtIZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2118659666544582931",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24629,
+          "following_count": 700,
+          "like_count": 25139,
+          "listed_count": 67,
+          "media_count": 490,
+          "tweet_count": 13660
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

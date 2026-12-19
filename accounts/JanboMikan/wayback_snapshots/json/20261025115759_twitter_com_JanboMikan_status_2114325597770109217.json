@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2113948623709032875",
+    "created_at": "2026-10-25T11:57:59.000Z",
+    "display_text_range": [
+      7,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T12:57:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114325597770109217"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2093565115270660096",
+          "start": 0,
+          "username": "0z8wk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114325597770109217",
+    "in_reply_to_user_id": "2093565115270660096",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114284085761946099",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0z8wk 这是我的小巧思"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 113,
+        "media_key": "3_2114284080170946560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdyK0DaUAApkcH.jpg",
+        "width": 71
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2113948623709032875",
+        "created_at": "2026-10-25T11:57:59.000Z",
+        "display_text_range": [
+          7,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T12:57:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114325597770109217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2093565115270660096",
+              "start": 0,
+              "username": "0z8wk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114325597770109217",
+        "in_reply_to_user_id": "2093565115270660096",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114284085761946099",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0z8wk 这是我的小巧思"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114284080170946560"
+          ]
+        },
+        "author_id": "2093565115270660096",
+        "conversation_id": "2113948623709032875",
+        "created_at": "2026-10-25T09:13:02.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T10:13:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114284085761946099"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9COL1EjVlb",
+              "end": 41,
+              "expanded_url": "https://x.com/0z8wk/status/2114284085761946099/photo/1",
+              "media_key": "3_2114284080170946560",
+              "start": 18,
+              "url": "https://t.co/9COL1EjVlb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114284085761946099",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114284080170946560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113948623709032875",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan 这么细节😂 https://t.co/9COL1EjVlb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2114325597770109217",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24143,
+          "following_count": 691,
+          "like_count": 24816,
+          "listed_count": 66,
+          "media_count": 477,
+          "tweet_count": 13448
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-29T05:04:05.000Z",
+        "description": "睡觉中😪",
+        "id": "2093565115270660096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114284085761946099",
+        "name": "桀桀桀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093565115270660096/1789129965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093565618406739968/IYyWWv05_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 16,
+          "like_count": 1338,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 361
+        },
+        "url": "",
+        "username": "0z8wk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2130618463261729128",
+    "created_at": "2026-12-10T07:56:29.000Z",
+    "display_text_range": [
+      16,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T08:56:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130934665771196835"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1770997146936102912",
+          "start": 0,
+          "username": "ykKgj8N3DH_Kgv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130934665771196835",
+    "in_reply_to_user_id": "1770997146936102912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130675339861131630",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ykKgj8N3DH_Kgv 毕竟还有额外劳动x"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2130618463261729128",
+        "created_at": "2026-12-10T07:56:29.000Z",
+        "display_text_range": [
+          16,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T08:56:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130934665771196835"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1770997146936102912",
+              "start": 0,
+              "username": "ykKgj8N3DH_Kgv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130934665771196835",
+        "in_reply_to_user_id": "1770997146936102912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130675339861131630",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ykKgj8N3DH_Kgv 毕竟还有额外劳动x"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1770997146936102912",
+        "conversation_id": "2130618463261729128",
+        "created_at": "2026-12-09T14:46:01.000Z",
+        "display_text_range": [
+          12,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T15:46:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130675339861131630"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130675339861131630",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130618463261729128",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan 😏老板，这，薪水，你，不长点儿不太好吧。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "生活号 @TainiiMikan || 是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2130934665771196835",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2129493900440346671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26395,
+          "following_count": 774,
+          "like_count": 26538,
+          "listed_count": 72,
+          "media_count": 528,
+          "tweet_count": 14474
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-22T02:13:55.000Z",
+        "description": "生是变态，死是死变态。 祝你平安、幸福、健康、快乐。 真想不明白这小脑瓜子，那么普通却这么自信的变态🤪",
+        "id": "1770997146936102912",
+        "is_identity_verified": false,
+        "location": "AX J1745.6-2900,W 24, Cul 1742",
+        "most_recent_tweet_id": "2130894557063840218",
+        "name": "要出门打工嘅肥猫🐈",
+        "pinned_tweet_id": "1851811472873250969",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1770997146936102912/1785106281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107785109344817153/W28hK7B1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 646,
+          "following_count": 317,
+          "like_count": 105406,
+          "listed_count": 3,
+          "media_count": 5646,
+          "tweet_count": 83746
+        },
+        "url": "",
+        "username": "ykKgj8N3DH_Kgv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

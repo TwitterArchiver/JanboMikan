@@ -1,0 +1,450 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2121254555644277031",
+    "created_at": "2026-11-14T01:46:07.000Z",
+    "display_text_range": [
+      37,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T02:46:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121419373831422265"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1052903358900580352",
+          "start": 0,
+          "username": "Kalin_1124"
+        },
+        {
+          "end": 25,
+          "id": "4313176880",
+          "start": 12,
+          "username": "Hoshino_fuji"
+        },
+        {
+          "end": 36,
+          "id": "2658834144",
+          "start": 26,
+          "username": "JOERze_VR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121419373831422265",
+    "in_reply_to_user_id": "1052903358900580352",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121254555644277031",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kalin_1124 @Hoshino_fuji @JOERze_VR 🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2121254548136476672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXA1xcvbQAAItVf.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2121254555644277031",
+        "created_at": "2026-11-14T01:46:07.000Z",
+        "display_text_range": [
+          37,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T02:46:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121419373831422265"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1052903358900580352",
+              "start": 0,
+              "username": "Kalin_1124"
+            },
+            {
+              "end": 25,
+              "id": "4313176880",
+              "start": 12,
+              "username": "Hoshino_fuji"
+            },
+            {
+              "end": 36,
+              "id": "2658834144",
+              "start": 26,
+              "username": "JOERze_VR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121419373831422265",
+        "in_reply_to_user_id": "1052903358900580352",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121254555644277031",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kalin_1124 @Hoshino_fuji @JOERze_VR 🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121254548136476672"
+          ]
+        },
+        "author_id": "1052903358900580352",
+        "conversation_id": "2121254555644277031",
+        "created_at": "2026-11-13T14:51:11.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:51:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121254555644277031"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 35,
+              "id": "1976995735532138496",
+              "start": 24,
+              "username": "JanboMikan"
+            },
+            {
+              "end": 51,
+              "id": "4313176880",
+              "start": 38,
+              "username": "Hoshino_fuji"
+            },
+            {
+              "end": 64,
+              "id": "2658834144",
+              "start": 54,
+              "username": "JOERze_VR"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Free X (Twitter) circle generator. See the people you talk with most, who replies back and who your biggest fan is, drawn as a picture to share. No login.",
+              "display_url": "wishkit.io/x-circle",
+              "end": 97,
+              "expanded_url": "https://www.wishkit.io/x-circle",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 74,
+              "status": 200,
+              "title": "X Circle Generator: See Who You Talk With Most on X | WishKit",
+              "unwound_url": "https://www.wishkit.io/x-circle",
+              "url": "https://t.co/AhuqfAeKH4"
+            },
+            {
+              "display_url": "pic.x.com/mPUsgNiFws",
+              "end": 121,
+              "expanded_url": "https://x.com/Kalin_1124/status/2121254555644277031/photo/1",
+              "media_key": "3_2121254548136476672",
+              "start": 98,
+              "url": "https://t.co/mPUsgNiFws"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121254555644277031",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121254548136476672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 319,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "My X circle!\n\n我最常聊的人：\n🥇 @JanboMikan\n🥈 @Hoshino_fuji\n🥉 @JOERze_VR\n\n你也來做一個： https://t.co/AhuqfAeKH4 https://t.co/mPUsgNiFws"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2121419373831422265",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24906,
+          "following_count": 706,
+          "like_count": 25381,
+          "listed_count": 67,
+          "media_count": 497,
+          "tweet_count": 13813
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-18T12:44:57.000Z",
+        "description": "07｜男｜喵｜吃飯展示 #卡林吃吃喵",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 18,
+                "start": 12,
+                "tag": "卡林吃吃喵"
+              }
+            ]
+          }
+        },
+        "id": "1052903358900580352",
+        "is_identity_verified": false,
+        "location": "owo",
+        "most_recent_tweet_id": "2121313899781988686",
+        "name": "卡林喵～",
+        "pinned_tweet_id": "2107408293341847943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1052903358900580352/1791472994",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014910609528442880/ftm3U_oA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 904,
+          "following_count": 2605,
+          "like_count": 73668,
+          "listed_count": 3,
+          "media_count": 987,
+          "tweet_count": 14137
+        },
+        "url": "",
+        "username": "Kalin_1124",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2015-11-21T15:14:23.000Z",
+        "description": "| 星穹阑珊，草野风动，斯人舞萤，其名为藤｜叫我小藤就行｜My beloved @nationalpurevf4｜Luv NASA｜🌍地球人 | love the world🇺🇳｜正在学习的语言：🇯🇵🇬🇧🇩🇪｜外语账号：@xiaoteng___ | 只想要你听到我 |",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 40,
+                "username": "nationalpurevf4"
+              },
+              {
+                "end": 122,
+                "start": 110,
+                "username": "xiaoteng___"
+              }
+            ]
+          }
+        },
+        "id": "4313176880",
+        "is_identity_verified": false,
+        "location": "真理子怀里",
+        "most_recent_tweet_id": "2121413321081704845",
+        "name": "星野ふじ",
+        "pinned_tweet_id": "2092544341155979326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4313176880/1787735483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092628974954504192/4swLS2sK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6227,
+          "following_count": 1334,
+          "like_count": 4472,
+          "listed_count": 7,
+          "media_count": 768,
+          "tweet_count": 2784
+        },
+        "url": "",
+        "username": "Hoshino_fuji",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-07-19T06:50:34.000Z",
+        "description": "Twitch Partner 紫勾勾🍡\nYoutube萬訂🎀\n恋ゆきママ@koiyuki841201\n紫陽パパ@ziyang0719\n語言：中文O/日本語▲/ENG▲ \n特色：FPS、女裝精華、爵士鼓Cover\nHashtag #嬌蘿\nFanArt #嬌繪\nFanName #狐焦糖粉\n#個人勢 #台灣Vtuber",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 117,
+                "start": 114,
+                "tag": "嬌蘿"
+              },
+              {
+                "end": 128,
+                "start": 125,
+                "tag": "嬌繪"
+              },
+              {
+                "end": 142,
+                "start": 137,
+                "tag": "狐焦糖粉"
+              },
+              {
+                "end": 147,
+                "start": 143,
+                "tag": "個人勢"
+              },
+              {
+                "end": 157,
+                "start": 148,
+                "tag": "台灣Vtuber"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 50,
+                "start": 36,
+                "username": "koiyuki841201"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "ziyang0719"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/joerze",
+                "end": 23,
+                "expanded_url": "https://lit.link/joerze",
+                "start": 0,
+                "url": "https://t.co/KFXiRHiuVJ"
+              }
+            ]
+          }
+        },
+        "id": "2658834144",
+        "is_identity_verified": false,
+        "location": "台灣",
+        "most_recent_tweet_id": "2121206197286285374",
+        "name": "焦兒JOERze🌸蘿太Vtuber",
+        "pinned_tweet_id": "1831192654723588572",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2658834144/1648193665",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1685664382376890368/gJ5qTY_e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23220,
+          "following_count": 1550,
+          "like_count": 132477,
+          "listed_count": 53,
+          "media_count": 2435,
+          "tweet_count": 85723
+        },
+        "url": "https://t.co/KFXiRHiuVJ",
+        "username": "JOERze_VR",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

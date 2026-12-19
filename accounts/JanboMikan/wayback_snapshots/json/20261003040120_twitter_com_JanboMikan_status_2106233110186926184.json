@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2106088677512524281",
+    "created_at": "2026-10-03T04:01:20.000Z",
+    "display_text_range": [
+      27,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T05:01:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106233110186926184"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1510601261019631618",
+          "start": 0,
+          "username": "kujirarara_"
+        },
+        {
+          "end": 26,
+          "id": "1954601674083053569",
+          "start": 13,
+          "username": "JuSakuyuLime"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106233110186926184",
+    "in_reply_to_user_id": "1510601261019631618",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106232854296551762",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kujirarara_ @JuSakuyuLime 抄我的拍照姿势不如抄我😋"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2106088677512524281",
+        "created_at": "2026-10-03T04:01:20.000Z",
+        "display_text_range": [
+          27,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T05:01:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106233110186926184"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1510601261019631618",
+              "start": 0,
+              "username": "kujirarara_"
+            },
+            {
+              "end": 26,
+              "id": "1954601674083053569",
+              "start": 13,
+              "username": "JuSakuyuLime"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106233110186926184",
+        "in_reply_to_user_id": "1510601261019631618",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106232854296551762",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kujirarara_ @JuSakuyuLime 抄我的拍照姿势不如抄我😋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1510601261019631618",
+        "conversation_id": "2106088677512524281",
+        "created_at": "2026-10-03T04:00:19.000Z",
+        "display_text_range": [
+          26,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T05:00:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106232854296551762"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            },
+            {
+              "end": 25,
+              "id": "1954601674083053569",
+              "start": 12,
+              "username": "JuSakuyuLime"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106232854296551762",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106208293740028082",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan @JuSakuyuLime 抄袭你的拍照姿势😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2106233110186926184",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23296,
+          "following_count": 679,
+          "like_count": 24181,
+          "listed_count": 65,
+          "media_count": 452,
+          "tweet_count": 13027
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-03T12:53:09.000Z",
+        "description": "可以叫我蓝鲸喵🐳 | Social Democracy | She/Her | MtF | Trans-les | CN/EN/JP | 轨道交通/城市规划/历史研究/日常 | 🩵🩷🤍🩷🩵 \n最喜欢的姐姐@JuSakuyuLime 妈妈@zimu_yyd",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 115,
+                "start": 102,
+                "username": "JuSakuyuLime"
+              },
+              {
+                "end": 127,
+                "start": 118,
+                "username": "zimu_yyd"
+              }
+            ]
+          }
+        },
+        "id": "1510601261019631618",
+        "is_identity_verified": false,
+        "location": "すみだ水族館",
+        "most_recent_tweet_id": "2106232854296551762",
+        "name": "くじら",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1510601261019631618/1749778162",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083164170384769024/D6klotBi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3167,
+          "following_count": 641,
+          "like_count": 125431,
+          "listed_count": 19,
+          "media_count": 1533,
+          "tweet_count": 8536
+        },
+        "url": "",
+        "username": "kujirarara_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-10T17:52:21.000Z",
+        "description": "Antipathy World🌏\n光影‖生活‖趣聞‖新思\n攝影專業在讀/琦鏡光影綜合體現主理人\n同位体@SakiYuringOL（互fo only）\n琦鏡官推@SakiPrismOnline\n家🐷@zimu_yyd\n最喜欢的姐姐@kujirarara_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 51,
+                "username": "SakiYuringOL"
+              },
+              {
+                "end": 95,
+                "start": 79,
+                "username": "SakiPrismOnline"
+              },
+              {
+                "end": 107,
+                "start": 98,
+                "username": "zimu_yyd"
+              },
+              {
+                "end": 126,
+                "start": 114,
+                "username": "kujirarara_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2078453471729303811/0GDHO7B6kp",
+                "start": 0,
+                "url": "https://t.co/1QxVED8BHb"
+              }
+            ]
+          }
+        },
+        "id": "1954601674083053569",
+        "is_identity_verified": false,
+        "location": "偽物實驗室",
+        "most_recent_tweet_id": "2106192380072477178",
+        "name": "雎咲 柚檸",
+        "pinned_tweet_id": "2095404291125362787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954601674083053569/1785065577",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101309197048860672/-gx1D6IJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 657,
+          "following_count": 2209,
+          "like_count": 4965,
+          "listed_count": 1,
+          "media_count": 416,
+          "tweet_count": 2494
+        },
+        "url": "https://t.co/1QxVED8BHb",
+        "username": "JuSakuyuLime",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

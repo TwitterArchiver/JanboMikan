@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2125545038130409887",
+    "created_at": "2026-11-27T09:06:19.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T10:06:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126241196486123617"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1743643737341730816",
+          "start": 0,
+          "username": "China_chenyan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126241196486123617",
+    "in_reply_to_user_id": "1743643737341730816",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125953842160570842",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@China_chenyan 那就对了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2125545038130409887",
+        "created_at": "2026-11-27T09:06:19.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:06:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126241196486123617"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1743643737341730816",
+              "start": 0,
+              "username": "China_chenyan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126241196486123617",
+        "in_reply_to_user_id": "1743643737341730816",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125953842160570842",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@China_chenyan 那就对了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1743643737341730816",
+        "conversation_id": "2125545038130409887",
+        "created_at": "2026-11-26T14:04:28.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T15:04:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125953842160570842"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125953842160570842",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125545038130409887",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan 等一下，我有点绕不过来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2126241196486123617",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25503,
+          "following_count": 720,
+          "like_count": 25899,
+          "listed_count": 67,
+          "media_count": 515,
+          "tweet_count": 14144
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-06T14:41:00.000Z",
+        "description": "BREAK THE LIMTS(突破限制)\n玩各种游戏包括(移动:暗区突围，第五人格，我的世界中国版，KARDS，明日之后)\n请关注我其他频道\nKS:沉言\nDY:沉言\nBilibili:chenyan沉言\n我任何方面都涉及一些(政治除外)，也没有什么特别的想法\n我有一个很大的梦想正在推进当中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@cn-chenyan-yt…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@cn-chenyan-yt?si=M7Rq9yP6TRDrwOyW",
+                "start": 0,
+                "url": "https://t.co/UKp83R3k4s"
+              }
+            ]
+          }
+        },
+        "id": "1743643737341730816",
+        "is_identity_verified": false,
+        "location": "China hebei",
+        "most_recent_tweet_id": "2125972139719500209",
+        "name": "Chen Yan",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1743643737341730816/1795343430",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028738465144455168/IA5lrkq5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 94,
+          "like_count": 42,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 108
+        },
+        "url": "https://t.co/UKp83R3k4s",
+        "username": "China_chenyan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

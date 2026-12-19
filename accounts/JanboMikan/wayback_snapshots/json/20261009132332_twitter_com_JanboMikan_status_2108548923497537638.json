@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2108512815438774478",
+    "created_at": "2026-10-09T13:23:32.000Z",
+    "display_text_range": [
+      11,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T14:23:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108548923497537638"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1969723910561423360",
+          "start": 0,
+          "username": "kamuxiy_1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108548923497537638",
+    "in_reply_to_user_id": "1969723910561423360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108546374539071640",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kamuxiy_1 大爷表示羡慕"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 850,
+        "media_key": "3_2108546364045234176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUMPvx1bkAAe848.jpg",
+        "width": 850
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2108512815438774478",
+        "created_at": "2026-10-09T13:23:32.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T14:23:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108548923497537638"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1969723910561423360",
+              "start": 0,
+              "username": "kamuxiy_1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108548923497537638",
+        "in_reply_to_user_id": "1969723910561423360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108546374539071640",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kamuxiy_1 大爷表示羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108546364045234176"
+          ]
+        },
+        "author_id": "1969723910561423360",
+        "conversation_id": "2108512815438774478",
+        "created_at": "2026-10-09T13:13:25.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T14:13:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108546374539071640"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UWD47zt1Ti",
+              "end": 53,
+              "expanded_url": "https://x.com/kamuxiy_1/status/2108546374539071640/photo/1",
+              "media_key": "3_2108546364045234176",
+              "start": 30,
+              "url": "https://t.co/UWD47zt1Ti"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108546374539071640",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108546364045234176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108512815438774478",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan 可能不是大爷，是冯诺依曼派的应届生 https://t.co/UWD47zt1Ti"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2108548923497537638",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23742,
+          "following_count": 686,
+          "like_count": 24349,
+          "listed_count": 66,
+          "media_count": 460,
+          "tweet_count": 13174
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-21T11:22:39.000Z",
+        "description": "When I wish upon a star...\n182/70 想到什么发什么\n仅调色无p手机相机直出（应该不是因为不会修图）\n（诶woc这裙子怎么这么好看）\n～正在逐渐被AI替代～",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/kamuxiy",
+                "end": 23,
+                "expanded_url": "http://www.github.com/kamuxiy",
+                "start": 0,
+                "url": "https://t.co/hu2Wjji5F1"
+              }
+            ]
+          }
+        },
+        "id": "1969723910561423360",
+        "is_identity_verified": false,
+        "location": "梦",
+        "most_recent_tweet_id": "2108546374539071640",
+        "name": "遊鹤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1969723910561423360/1758454587",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071974606181724160/LdgkGkmA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 32,
+          "like_count": 160,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 22
+        },
+        "url": "https://t.co/hu2Wjji5F1",
+        "username": "kamuxiy_1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

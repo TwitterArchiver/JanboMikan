@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2129174296648200519",
+    "created_at": "2026-12-05T14:50:47.000Z",
+    "display_text_range": [
+      27,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T15:50:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129226986740658430"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1510601261019631618",
+          "start": 0,
+          "username": "kujirarara_"
+        },
+        {
+          "end": 26,
+          "id": "1954601674083053569",
+          "start": 13,
+          "username": "JuSakuyuLime"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129226986740658430",
+    "in_reply_to_user_id": "1510601261019631618",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129174296648200519",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kujirarara_ @JuSakuyuLime 左一口右一口"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129174282597187584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxYuqsaQAA6aOf.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2129174296648200519",
+        "created_at": "2026-12-05T14:50:47.000Z",
+        "display_text_range": [
+          27,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T15:50:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129226986740658430"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1510601261019631618",
+              "start": 0,
+              "username": "kujirarara_"
+            },
+            {
+              "end": 26,
+              "id": "1954601674083053569",
+              "start": 13,
+              "username": "JuSakuyuLime"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129226986740658430",
+        "in_reply_to_user_id": "1510601261019631618",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129174296648200519",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kujirarara_ @JuSakuyuLime 左一口右一口"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129174282597187584"
+          ]
+        },
+        "author_id": "1510601261019631618",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2129174296648200519",
+        "created_at": "2026-12-05T11:21:25.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T12:21:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129174296648200519"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LIp5KRzVLO",
+              "end": 32,
+              "expanded_url": "https://x.com/kujirarara_/status/2129174296648200519/photo/1",
+              "media_key": "3_2129174282597187584",
+              "start": 9,
+              "url": "https://t.co/LIp5KRzVLO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129174296648200519",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129174282597187584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1113,
+          "like_count": 70,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "小母猫买一送一😋 https://t.co/LIp5KRzVLO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2129226986740658430",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26055,
+          "following_count": 735,
+          "like_count": 26234,
+          "listed_count": 72,
+          "media_count": 524,
+          "tweet_count": 14304
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-03T12:53:09.000Z",
+        "description": "可以叫我蓝鲸喵🐳 🩵🩷🤍🩷🩵\nSocial Democracy | She/Her | MtF | Trans-les | Ace\n轨道交通/城市规划/历史研究/日常\n最喜欢的姐姐@JuSakuyuLime",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 90,
+                "username": "JuSakuyuLime"
+              }
+            ]
+          }
+        },
+        "id": "1510601261019631618",
+        "is_identity_verified": false,
+        "location": "すみだ水族館",
+        "most_recent_tweet_id": "2129219474788356378",
+        "name": "くじら",
+        "pinned_tweet_id": "2106191655321911668",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1510601261019631618/1791683490",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083164170384769024/D6klotBi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4066,
+          "following_count": 685,
+          "like_count": 134146,
+          "listed_count": 21,
+          "media_count": 1627,
+          "tweet_count": 9520
+        },
+        "url": "",
+        "username": "kujirarara_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-10T17:52:21.000Z",
+        "description": "棱鏡閾限，光影策踵。\nAntipathy World🌏\n光影‖生活‖趣聞‖新思\n攝影專業在讀/琦鏡光影綜合體現主理人\n同位体@SakiYuringOL（互fo only）\n琦鏡官推@SakiPrismOnline\n最喜欢的姐姐@kujirarara_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 62,
+                "username": "SakiYuringOL"
+              },
+              {
+                "end": 106,
+                "start": 90,
+                "username": "SakiPrismOnline"
+              },
+              {
+                "end": 125,
+                "start": 113,
+                "username": "kujirarara_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2078453471729303811/0GDHO7B6kp",
+                "start": 0,
+                "url": "https://t.co/1QxVED8BHb"
+              }
+            ]
+          }
+        },
+        "id": "1954601674083053569",
+        "is_identity_verified": false,
+        "location": "偽物實驗室",
+        "most_recent_tweet_id": "2129203160699093276",
+        "name": "雎咲 柚檸",
+        "pinned_tweet_id": "2127228693366083823",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954601674083053569/1793587746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101309197048860672/-gx1D6IJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 909,
+          "following_count": 2258,
+          "like_count": 5786,
+          "listed_count": 0,
+          "media_count": 479,
+          "tweet_count": 2747
+        },
+        "url": "https://t.co/1QxVED8BHb",
+        "username": "JuSakuyuLime",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2111411908859597135",
+    "created_at": "2026-10-18T04:06:33.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T05:06:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111670244175728921"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1960013012343070721",
+          "start": 0,
+          "username": "kawaiismalltori"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111670244175728921",
+    "in_reply_to_user_id": "1960013012343070721",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111423031386214666",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kawaiismalltori 😱😱😱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2111411908859597135",
+        "created_at": "2026-10-18T04:06:33.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T05:06:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111670244175728921"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1960013012343070721",
+              "start": 0,
+              "username": "kawaiismalltori"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111670244175728921",
+        "in_reply_to_user_id": "1960013012343070721",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111423031386214666",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kawaiismalltori 😱😱😱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1960013012343070721",
+        "conversation_id": "2111411908859597135",
+        "created_at": "2026-10-17T11:44:13.000Z",
+        "display_text_range": [
+          12,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:44:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111423031386214666"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111423031386214666",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 96,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111422707455906097",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan 領導：就是JanboMikan😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2111670244175728921",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24032,
+          "following_count": 689,
+          "like_count": 24635,
+          "listed_count": 66,
+          "media_count": 469,
+          "tweet_count": 13333
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-25T16:15:02.000Z",
+        "description": "我是Mochirin小麻糬🍡\n每天都被床鋪怪物吃掉的嗜睡哥布林\n歡迎追蹤，私訊騷擾🆗\n#chastity #permanentlock #SPH #dildotraining",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 52,
+                "start": 43,
+                "tag": "chastity"
+              },
+              {
+                "end": 67,
+                "start": 53,
+                "tag": "permanentlock"
+              },
+              {
+                "end": 72,
+                "start": 68,
+                "tag": "SPH"
+              },
+              {
+                "end": 87,
+                "start": 73,
+                "tag": "dildotraining"
+              }
+            ]
+          }
+        },
+        "id": "1960013012343070721",
+        "is_identity_verified": false,
+        "location": "家裡蹲",
+        "most_recent_tweet_id": "2111519120227483818",
+        "name": "Mochirin(小麻糬）🍡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1960013012343070721/1756139198",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023487253658644480/ETfXgHFy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 880,
+          "like_count": 21907,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 890
+        },
+        "url": "",
+        "username": "kawaiismalltori",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

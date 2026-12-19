@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2111425936596046111",
+    "created_at": "2026-10-18T04:06:01.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T05:06:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111670109450477665"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2023571607780782080",
+          "start": 0,
+          "username": "Haoyue0y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111670109450477665",
+    "in_reply_to_user_id": "2023571607780782080",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111425936596046111",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Haoyue0y 摸摸🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2111425936596046111",
+        "created_at": "2026-10-18T04:06:01.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T05:06:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111670109450477665"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2023571607780782080",
+              "start": 0,
+              "username": "Haoyue0y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111670109450477665",
+        "in_reply_to_user_id": "2023571607780782080",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111425936596046111",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Haoyue0y 摸摸🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023571607780782080",
+        "conversation_id": "2111425936596046111",
+        "created_at": "2026-10-17T11:55:46.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:55:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111425936596046111"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/JanboMikan/sta…",
+              "end": 135,
+              "expanded_url": "https://twitter.com/JanboMikan/status/2111302979953533102",
+              "start": 112,
+              "url": "https://t.co/PhWdbXQnr0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111425936596046111",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 81,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111302979953533102",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "羡慕天天穿女装的，我也好想天天穿…我能做到吗？我不想躲着穿啊，可还是每天晚上都等家人睡了自己在房间里，在床上穿…痛苦啊，害怕被发现，害怕家人发现了会扔掉我的衣服，可我真的很喜欢啊…可我连自己喜欢穿的衣服都要躲起来，难受呜～ https://t.co/PhWdbXQnr0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2111670109450477665",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24031,
+          "following_count": 689,
+          "like_count": 24633,
+          "listed_count": 66,
+          "media_count": 469,
+          "tweet_count": 13331
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-17T01:34:33.000Z",
+        "description": "中国人｜游戏鸣潮/星铁/原神/异环（NTE）｜生产日期2003年1月5日｜23岁大龄小朋友｜独爱女装｜想穿上女装出门被叫姐姐｜欢迎大家来扩列｜欢迎对我使用她/彼女（かのじょ）/she/her｜皓月（hào yuè）｜皓月（こうげつ）｜Haoyue｜谢谢大家的喜欢❤️｜祝大家天天开心喵～",
+        "id": "2023571607780782080",
+        "is_identity_verified": false,
+        "location": "贵州 安顺",
+        "most_recent_tweet_id": "2111645209310445598",
+        "name": "皓月",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023571607780782080/1789898336",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098192117755695104/ZWH3pwmj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 218,
+          "following_count": 548,
+          "like_count": 2215,
+          "listed_count": 0,
+          "media_count": 173,
+          "tweet_count": 1457
+        },
+        "url": "",
+        "username": "Haoyue0y",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

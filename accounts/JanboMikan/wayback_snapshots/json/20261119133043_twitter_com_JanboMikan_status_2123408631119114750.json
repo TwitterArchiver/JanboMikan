@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2123008316305731812",
+    "created_at": "2026-11-19T13:30:43.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:30:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123408631119114750"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1923277252646797316",
+          "start": 0,
+          "username": "guilingzhouyi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123408631119114750",
+    "in_reply_to_user_id": "1923277252646797316",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123206412360929284",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@guilingzhouyi DX"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2123008316305731812",
+        "created_at": "2026-11-19T13:30:43.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:30:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123408631119114750"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1923277252646797316",
+              "start": 0,
+              "username": "guilingzhouyi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123408631119114750",
+        "in_reply_to_user_id": "1923277252646797316",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123206412360929284",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@guilingzhouyi DX"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1923277252646797316",
+        "conversation_id": "2123008316305731812",
+        "created_at": "2026-11-19T00:07:10.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T01:07:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123206412360929284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123206412360929284",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123008316305731812",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan XD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2123408631119114750",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25111,
+          "following_count": 711,
+          "like_count": 25579,
+          "listed_count": 67,
+          "media_count": 505,
+          "tweet_count": 13937
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-16T07:20:45.000Z",
+        "description": "06 ‖ 计算机 ‖ 大二 ‖ 社恐型INTJ \n全天候高强度在线…\n日常 / 二次元（弃惹，但穿捏） / Vibe coding（）\n不擅表达qwq，想一句话要好久（初次见面会很人情哦），不过能提供情绪价值（大概？），简介就先这样写喵~，后面再说捏~，因为比较懒…（2改）",
+        "id": "1923277252646797316",
+        "is_identity_verified": false,
+        "location": "想在哪就在哪~ ",
+        "most_recent_tweet_id": "2123398873666515326",
+        "name": "真一喵~",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1923277252646797316/1793975888",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118714554503081984/W6c0GLGs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 189,
+          "following_count": 209,
+          "like_count": 1844,
+          "listed_count": 1,
+          "media_count": 13,
+          "tweet_count": 1094
+        },
+        "url": "",
+        "username": "guilingzhouyi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

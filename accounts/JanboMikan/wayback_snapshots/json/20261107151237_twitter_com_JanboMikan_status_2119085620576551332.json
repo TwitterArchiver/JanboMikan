@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2119022065143455884",
+    "created_at": "2026-11-07T15:12:37.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T16:12:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119085620576551332"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "427197418",
+          "start": 0,
+          "username": "Refixxx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119085620576551332",
+    "in_reply_to_user_id": "427197418",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119023182074290398",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Refixxx 雷霆零深x"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2119022065143455884",
+        "created_at": "2026-11-07T15:12:37.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T16:12:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119085620576551332"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "427197418",
+              "start": 0,
+              "username": "Refixxx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119085620576551332",
+        "in_reply_to_user_id": "427197418",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119023182074290398",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Refixxx 雷霆零深x"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "427197418",
+        "conversation_id": "2119022065143455884",
+        "created_at": "2026-11-07T11:04:30.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T12:04:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119023182074290398"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119023182074290398",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 722,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119022065143455884",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan 偷偷做了零深🫶"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2119085620576551332",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24755,
+          "following_count": 703,
+          "like_count": 25177,
+          "listed_count": 67,
+          "media_count": 491,
+          "tweet_count": 13686
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-12-03T07:10:24.000Z",
+        "description": "给蚂蚁🐉交保护费还是有点用的",
+        "id": "427197418",
+        "is_identity_verified": false,
+        "location": "Minamiboso-shi, Chiba",
+        "most_recent_tweet_id": "2119085581741473946",
+        "name": "黑口苗",
+        "pinned_tweet_id": "2108744349035204635",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/427197418/1789649982",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107959960990781440/3BIhqlFN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 730,
+          "following_count": 499,
+          "like_count": 935,
+          "listed_count": 3,
+          "media_count": 276,
+          "tweet_count": 27445
+        },
+        "url": "",
+        "username": "Refixxx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

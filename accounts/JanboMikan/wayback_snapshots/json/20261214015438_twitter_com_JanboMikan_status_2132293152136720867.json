@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2132068018067038512",
+    "created_at": "2026-12-14T01:54:38.000Z",
+    "display_text_range": [
+      16,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T02:54:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132293152136720867"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2109813375857201152",
+          "start": 0,
+          "username": "Monkey_King613"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132293152136720867",
+    "in_reply_to_user_id": "2109813375857201152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132277889777422625",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Monkey_King613 鉴跨来了x"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2132068018067038512",
+        "created_at": "2026-12-14T01:54:38.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T02:54:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132293152136720867"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2109813375857201152",
+              "start": 0,
+              "username": "Monkey_King613"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132293152136720867",
+        "in_reply_to_user_id": "2109813375857201152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132277889777422625",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Monkey_King613 鉴跨来了x"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109813375857201152",
+        "conversation_id": "2132068018067038512",
+        "created_at": "2026-12-14T00:53:59.000Z",
+        "display_text_range": [
+          12,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T01:53:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132277889777422625"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132277889777422625",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 912,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132068018067038512",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan Why TF she listening to you pee bro"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "生活号 @TainiiMikan || 是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2132293152136720867",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2129493900440346671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26939,
+          "following_count": 786,
+          "like_count": 26715,
+          "listed_count": 74,
+          "media_count": 536,
+          "tweet_count": 14592
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T01:08:54.000Z",
+        "description": "https://t.co/Gh1l7juWCr\nMy original account got permanently banned so if you want to follow me go to this account instead. Hopefully I can get it bac",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/Monkeyking6436…",
+                "end": 23,
+                "expanded_url": "https://x.com/Monkeyking64360?s=20",
+                "start": 0,
+                "url": "https://t.co/Gh1l7juWCr"
+              }
+            ]
+          }
+        },
+        "id": "2109813375857201152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132284285612593301",
+        "name": "Monkeyking",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109813375857201152/1793130703",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122171853116477440/xKjOVoFI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 4,
+          "like_count": 80,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 630
+        },
+        "url": "",
+        "username": "Monkey_King613",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

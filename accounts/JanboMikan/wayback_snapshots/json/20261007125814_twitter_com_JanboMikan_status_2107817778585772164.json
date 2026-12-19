@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2107815942730522900",
+    "created_at": "2026-10-07T12:58:14.000Z",
+    "display_text_range": [
+      42,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T13:58:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107817778585772164"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2035413632994193408",
+          "start": 0,
+          "username": "Yumesame10086"
+        },
+        {
+          "end": 29,
+          "id": "1633715238322466817",
+          "start": 15,
+          "username": "plumedream233"
+        },
+        {
+          "end": 41,
+          "id": "1950586459905572864",
+          "start": 30,
+          "username": "YuNan99175"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107817778585772164",
+    "in_reply_to_user_id": "2035413632994193408",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107816900302643607",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yumesame10086 @plumedream233 @YuNan99175 bench"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2107816900302643607].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2107816900302643607",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2107816900302643607"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2107815942730522900",
+        "created_at": "2026-10-07T12:58:14.000Z",
+        "display_text_range": [
+          42,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T13:58:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107817778585772164"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2035413632994193408",
+              "start": 0,
+              "username": "Yumesame10086"
+            },
+            {
+              "end": 29,
+              "id": "1633715238322466817",
+              "start": 15,
+              "username": "plumedream233"
+            },
+            {
+              "end": 41,
+              "id": "1950586459905572864",
+              "start": 30,
+              "username": "YuNan99175"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107817778585772164",
+        "in_reply_to_user_id": "2035413632994193408",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107816900302643607",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumesame10086 @plumedream233 @YuNan99175 bench"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2107817778585772164",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23541,
+          "following_count": 683,
+          "like_count": 24270,
+          "listed_count": 65,
+          "media_count": 458,
+          "tweet_count": 13114
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-21T17:50:22.000Z",
+        "description": "「此水几时休，此恨何时已」   『此恨烈烈無絕期』\n\n  💕齿轮   宠物 @Mave_503    \n\n🙄某些人请远离我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 38,
+                "username": "Mave_503"
+              }
+            ]
+          }
+        },
+        "id": "2035413632994193408",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103138075287453935",
+        "name": "Koeno🏳️‍⚧️",
+        "pinned_tweet_id": "2092018162619596858",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035413632994193408/1774117138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035414187921534977/WJ8XnsOJ_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1135,
+          "following_count": 98,
+          "like_count": 1761,
+          "listed_count": 2,
+          "media_count": 121,
+          "tweet_count": 1513
+        },
+        "url": "",
+        "username": "Yumesame10086",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-09T06:24:16.000Z",
+        "description": "也不会说什么了。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+ZypVzDRP-H4xM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+ZypVzDRP-H4xMTA1",
+                "start": 0,
+                "url": "https://t.co/T7IWsxdw5M"
+              }
+            ]
+          }
+        },
+        "id": "1633715238322466817",
+        "is_identity_verified": false,
+        "location": "终点之路—一切的起与终",
+        "most_recent_tweet_id": "2107816131163734071",
+        "name": "白羽梦",
+        "pinned_tweet_id": "2097005472192876614",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080622624196231168/HPn-F0fR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5041,
+          "following_count": 789,
+          "like_count": 12321,
+          "listed_count": 10,
+          "media_count": 866,
+          "tweet_count": 7727
+        },
+        "url": "https://t.co/T7IWsxdw5M",
+        "username": "plumedream233",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-30T15:57:14.000Z",
+        "description": "00后 mtf \n持证含糖  坐标天津\n25年十月二十六日开始hrt 同类互fo\n想要认识各位姐姐妹妹",
+        "id": "1950586459905572864",
+        "is_identity_verified": false,
+        "location": "罗德岛制药",
+        "most_recent_tweet_id": "2107816277834432823",
+        "name": "是丽萨酱啊🏳️‍⚧️🍥",
+        "pinned_tweet_id": "1980973712586494054",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1950586459905572864/1790731347",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980676471275282433/q6UtVP99_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 222,
+          "following_count": 66,
+          "like_count": 111,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 7
+        },
+        "url": "",
+        "username": "YuNan99175",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

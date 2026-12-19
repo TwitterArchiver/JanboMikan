@@ -1,0 +1,171 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120487593871888384"
+      ]
+    },
+    "author_id": "1976995735532138496",
+    "conversation_id": "2121921163903603067",
+    "created_at": "2026-11-15T11:00:03.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T12:00:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121921163903603067"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/c2S1U0JXuM",
+          "end": 119,
+          "expanded_url": "https://x.com/JanboMikan/status/2121921163903603067/photo/1",
+          "media_key": "3_2120487593871888384",
+          "start": 96,
+          "url": "https://t.co/c2S1U0JXuM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121921163903603067",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120487593871888384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我：爸，我吃糖的事被我妈发现了。\n爸：完了。\n我：没完，她说你年轻时候也吃过，还有医院开的疾病证明。\n爸：别听她瞎说，我当时是为了治脱发吃的色谱龙。再说我也没吃多久，去泰国切了之后就停药了。 https://t.co/c2S1U0JXuM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3142,
+        "media_key": "3_2120487593871888384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW18O1dbUAADwZD.jpg",
+        "width": 2561
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120487593871888384"
+          ]
+        },
+        "author_id": "1976995735532138496",
+        "conversation_id": "2121921163903603067",
+        "created_at": "2026-11-15T11:00:03.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T12:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121921163903603067"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c2S1U0JXuM",
+              "end": 119,
+              "expanded_url": "https://x.com/JanboMikan/status/2121921163903603067/photo/1",
+              "media_key": "3_2120487593871888384",
+              "start": 96,
+              "url": "https://t.co/c2S1U0JXuM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121921163903603067",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120487593871888384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我：爸，我吃糖的事被我妈发现了。\n爸：完了。\n我：没完，她说你年轻时候也吃过，还有医院开的疾病证明。\n爸：别听她瞎说，我当时是为了治脱发吃的色谱龙。再说我也没吃多久，去泰国切了之后就停药了。 https://t.co/c2S1U0JXuM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2121921163903603067",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24928,
+          "following_count": 707,
+          "like_count": 25406,
+          "listed_count": 67,
+          "media_count": 500,
+          "tweet_count": 13836
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

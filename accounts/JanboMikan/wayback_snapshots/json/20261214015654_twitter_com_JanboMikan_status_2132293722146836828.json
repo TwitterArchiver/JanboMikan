@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2132098900177940706",
+    "created_at": "2026-12-14T01:56:54.000Z",
+    "display_text_range": [
+      21,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T02:56:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132293722146836828"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1601617260439044096",
+          "start": 0,
+          "username": "we_0587"
+        },
+        {
+          "end": 20,
+          "id": "1788937111229304832",
+          "start": 9,
+          "username": "lingxi0311"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132293722146836828",
+    "in_reply_to_user_id": "1601617260439044096",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132261383542858005",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@we_0587 @lingxi0311 面面！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2132098900177940706",
+        "created_at": "2026-12-14T01:56:54.000Z",
+        "display_text_range": [
+          21,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T02:56:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132293722146836828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1601617260439044096",
+              "start": 0,
+              "username": "we_0587"
+            },
+            {
+              "end": 20,
+              "id": "1788937111229304832",
+              "start": 9,
+              "username": "lingxi0311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132293722146836828",
+        "in_reply_to_user_id": "1601617260439044096",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132261383542858005",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@we_0587 @lingxi0311 面面！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1601617260439044096",
+        "conversation_id": "2132098900177940706",
+        "created_at": "2026-12-13T23:48:23.000Z",
+        "display_text_range": [
+          24,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T00:48:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132261383542858005"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            },
+            {
+              "end": 23,
+              "id": "1788937111229304832",
+              "start": 12,
+              "username": "lingxi0311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132261383542858005",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132098900177940706",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan @lingxi0311 ！？面面？！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "生活号 @TainiiMikan || 是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2132293722146836828",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2129493900440346671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26940,
+          "following_count": 788,
+          "like_count": 26725,
+          "listed_count": 74,
+          "media_count": 536,
+          "tweet_count": 14599
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-10T16:38:17.000Z",
+        "description": "你好 我是個好人:D / (我純樂子 別看我 我怕)（不是mtf不是mtf不是mtf）",
+        "id": "1601617260439044096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132265093119553718",
+        "name": "†✟we✟†",
+        "pinned_tweet_id": "2126911700549169471",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1601617260439044096/1780791762",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025956937263886336/39mcej-d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 473,
+          "like_count": 4405,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 1599
+        },
+        "url": "",
+        "username": "we_0587",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-10T14:20:27.000Z",
+        "description": "无人问津的巷口~总是开满鲜花‖\n男娘，成为Lo汉/coser第九年，enfj，微社恐，属性是会捆人会调人的m(是小s最严厉的母亲），龟责糕手，常驻广州深圳‖找同好，🐧号1213992493",
+        "id": "1788937111229304832",
+        "is_identity_verified": false,
+        "location": "花城",
+        "most_recent_tweet_id": "2132099493038559688",
+        "name": "꒰ঌ灵溪溪吖໒꒱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788937111229304832/1751306082",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077850997423284224/mPiVH4AL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5640,
+          "following_count": 216,
+          "like_count": 1185,
+          "listed_count": 18,
+          "media_count": 32,
+          "tweet_count": 111
+        },
+        "url": "",
+        "username": "lingxi0311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

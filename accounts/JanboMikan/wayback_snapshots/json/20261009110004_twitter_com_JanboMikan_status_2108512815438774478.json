@@ -1,0 +1,171 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107470339710337025"
+      ]
+    },
+    "author_id": "1976995735532138496",
+    "conversation_id": "2108512815438774478",
+    "created_at": "2026-10-09T11:00:04.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T12:00:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108512815438774478"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/KJCufEEG19",
+          "end": 122,
+          "expanded_url": "https://x.com/JanboMikan/status/2108512815438774478/photo/1",
+          "media_key": "3_2107470339710337025",
+          "start": 99,
+          "url": "https://t.co/KJCufEEG19"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108512815438774478",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107470339710337025"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "去澡堂。\n一位来洗澡的大爷：闺女，你走错了，女浴室在对面。\n我不说话，当着大爷的面解开了浴巾。\n大爷惊恐地捂住了眼睛。\n几秒钟后，大爷从指缝里瞥了一眼，默默把手放下。\n然后尴尬地捂住了自己的裤裆。 https://t.co/KJCufEEG19"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2382,
+        "media_key": "3_2107470339710337025",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT89G60bQAE2DZD.jpg",
+        "width": 2257
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107470339710337025"
+          ]
+        },
+        "author_id": "1976995735532138496",
+        "conversation_id": "2108512815438774478",
+        "created_at": "2026-10-09T11:00:04.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T12:00:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108512815438774478"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KJCufEEG19",
+              "end": 122,
+              "expanded_url": "https://x.com/JanboMikan/status/2108512815438774478/photo/1",
+              "media_key": "3_2107470339710337025",
+              "start": 99,
+              "url": "https://t.co/KJCufEEG19"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108512815438774478",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107470339710337025"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "去澡堂。\n一位来洗澡的大爷：闺女，你走错了，女浴室在对面。\n我不说话，当着大爷的面解开了浴巾。\n大爷惊恐地捂住了眼睛。\n几秒钟后，大爷从指缝里瞥了一眼，默默把手放下。\n然后尴尬地捂住了自己的裤裆。 https://t.co/KJCufEEG19"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2108512815438774478",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23732,
+          "following_count": 686,
+          "like_count": 24347,
+          "listed_count": 66,
+          "media_count": 460,
+          "tweet_count": 13172
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2130980865211592757",
+    "created_at": "2026-12-10T13:54:05.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T14:54:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131024655788171459"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "912588181945458688",
+          "start": 0,
+          "username": "Yamato_YYT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131024655788171459",
+    "in_reply_to_user_id": "912588181945458688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130982739520421929",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yamato_YYT 威力强大"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2130980865211592757",
+        "created_at": "2026-12-10T13:54:05.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:54:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131024655788171459"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "912588181945458688",
+              "start": 0,
+              "username": "Yamato_YYT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131024655788171459",
+        "in_reply_to_user_id": "912588181945458688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130982739520421929",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yamato_YYT 威力强大"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "912588181945458688",
+        "conversation_id": "2130980865211592757",
+        "created_at": "2026-12-10T11:07:31.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:07:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130982739520421929"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130982739520421929",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 433,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130980865211592757",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan 各層面上都進行精準源頭打擊了（確信"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "生活号 @TainiiMikan || 是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2131024655788171459",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2129493900440346671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26411,
+          "following_count": 775,
+          "like_count": 26560,
+          "listed_count": 72,
+          "media_count": 530,
+          "tweet_count": 14492
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-26T08:02:32.000Z",
+        "description": "台湾国立交通大学鉄道研究会三十、三十一代副会長。 \nサークル「非主流鐵道調查部」編集者と「鉄道絵巻」 (https://t.co/pxTA2TTRsh) 管理者。\nフォローお願いします!\n🇹🇼🇯🇵🇹🇭🇮🇩",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "railway-emaki.blogspot.com",
+                "end": 75,
+                "expanded_url": "http://railway-emaki.blogspot.com",
+                "start": 52,
+                "url": "https://t.co/pxTA2TTRsh"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@yamamoto_tsai",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@yamamoto_tsai",
+                "start": 0,
+                "url": "https://t.co/9c9ViP5ofQ"
+              }
+            ]
+          }
+        },
+        "id": "912588181945458688",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2131011974519792065",
+        "name": "やまとY.Y.T. @非主流鐵道調查部",
+        "pinned_tweet_id": "1515196881672224772",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/912588181945458688/1748594997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1242551794275725313/2_mrJwbw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 931,
+          "following_count": 6275,
+          "like_count": 101682,
+          "listed_count": 6,
+          "media_count": 283,
+          "tweet_count": 17170
+        },
+        "url": "https://t.co/9c9ViP5ofQ",
+        "username": "Yamato_YYT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1976995735532138496",
+    "conversation_id": "2116485338566688890",
+    "created_at": "2026-11-01T00:15:18.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T01:15:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116685476690268554"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "18040189",
+          "start": 0,
+          "username": "MegamiRissa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116685476690268554",
+    "in_reply_to_user_id": "18040189",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116599153816150258",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MegamiRissa 😭😭😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976995735532138496",
+        "conversation_id": "2116485338566688890",
+        "created_at": "2026-11-01T00:15:18.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T01:15:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116685476690268554"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "18040189",
+              "start": 0,
+              "username": "MegamiRissa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116685476690268554",
+        "in_reply_to_user_id": "18040189",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116599153816150258",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MegamiRissa 😭😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "18040189",
+        "conversation_id": "2116485338566688890",
+        "created_at": "2026-10-31T18:32:17.000Z",
+        "display_text_range": [
+          12,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T19:32:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116599153816150258"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1976995735532138496",
+              "start": 0,
+              "username": "JanboMikan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116599153816150258",
+        "in_reply_to_user_id": "1976995735532138496",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116485338566688890",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JanboMikan Nicer than my dad. He disowned me and he ain’t even Asian."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-11T12:58:20.000Z",
+        "description": "是一只在制作经费贫穷的异世界厕纸穿越番第一集开头一分三十秒里出现站在反派身后常常会被电视台徽遮挡的镜头背景板最左边角落的连脸都是复制粘贴的全程台词只有和大家一起说的「噢，冲鸭」并3秒倒地最后在片尾滚动速度快到需要逐帧暂停才能看清的演员表中标注为「炮灰B」的0人在意的杂鱼酱 || 生活号 @TainiiMikan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 144,
+                "username": "TainiiMikan"
+              }
+            ]
+          }
+        },
+        "id": "1976995735532138496",
+        "is_identity_verified": false,
+        "location": "珠海(全广随机出现)",
+        "most_recent_tweet_id": "2116685476690268554",
+        "name": "ジャンボ蜜柑",
+        "pinned_tweet_id": "2030455087240519874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976995735532138496/1761750409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075454514812047362/ieswTjrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24343,
+          "following_count": 694,
+          "like_count": 24989,
+          "listed_count": 66,
+          "media_count": 483,
+          "tweet_count": 13541
+        },
+        "url": "",
+        "username": "JanboMikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-12-11T04:01:45.000Z",
+        "description": "🇰🇷🇺🇸🏳️‍⚧️🚺 | Former Vtuber NOW FLESHtubular\nMDNI | 21+ | Aspiring Director | Performer | Streamer | Professional Photographer | 💨🌲",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/megamirissa",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/megamirissa",
+                "start": 0,
+                "url": "https://t.co/IkC2YmGCLw"
+              }
+            ]
+          }
+        },
+        "id": "18040189",
+        "is_identity_verified": false,
+        "location": "Minneapolis, MN",
+        "most_recent_tweet_id": "2116673312801816898",
+        "name": "💕MegamiRissa💕",
+        "pinned_tweet_id": "2104582757963948197",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/18040189/1789143346",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062569823410724864/sqPV2N2g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 297,
+          "following_count": 875,
+          "like_count": 4528,
+          "listed_count": 19,
+          "media_count": 615,
+          "tweet_count": 10097
+        },
+        "url": "https://t.co/IkC2YmGCLw",
+        "username": "MegamiRissa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
